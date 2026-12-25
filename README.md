@@ -281,8 +281,9 @@ Issues are public, so do not post your API key or portfolio details.
 
 ## About us
 
-Cooper Small Business Services is a veteran-owned small business that provides bookkeeping services. We built this Addon
-and the Funds API that powers it. Learn more at [www.coopersbs.com](https://www.coopersbs.com).
+Cooper Small Business Services is a veteran-owned business offering virtual bookkeeping and technology services for
+businesses. I built this Addon and the Funds API that powers it. Learn more at
+[www.coopersbs.com](https://www.coopersbs.com).
 
 ## License
 
